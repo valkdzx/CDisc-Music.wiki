@@ -26,7 +26,7 @@ A link is written straight away. A search shows a list to pick from first.
 | `vk:` | VK Music |
 | `tt:` | TikTok, followed by a video number rather than words |
 | `local:` | The server's music folder, with Tab completion |
-| `broadcast:` | Not a search: makes a [[broadcast disc|Broadcasts]] |
+| `broadcast:` | Not a search: makes a [broadcast disc](Broadcasts) |
 
 Links need no prefix: CDisc works out where they belong. The full list, and what each source needs, is on [[Sources]].
 

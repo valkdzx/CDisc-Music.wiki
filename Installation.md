@@ -45,7 +45,7 @@ Everything lives in `plugins/CDisc/`.
 | `tokens.yml` | Keys, tokens and passwords. **Treat it as a password** |
 | `permissions.yml` | Who may do what, and limits for players who aren't staff |
 | `languages/` | Message files. See [[Languages]] |
-| `local/` | Your own audio files. See [[Local music folder|Local-Music-Folder]] |
+| `local/` | Your own audio files. See [Local music folder](Local-Music-Folder) |
 
 `/cdisc admin reload` re-reads all of them. Every setting is described by the comment beside it, and [[Configuration]] covers the files in more detail.
 

@@ -8,7 +8,7 @@
 | TikTok | links, or `tt:` + video number | nothing |
 | Twitch, Mixcloud, Reddit | links | nothing |
 | Discord attachments | links | nothing; Discord's links expire about a day after copying |
-| The server's music folder | `local:` | nothing. See [[Local music folder|Local-Music-Folder]] |
+| The server's music folder | `local:` | nothing. See [Local music folder](Local-Music-Folder) |
 | Any direct audio link | links | `enabled.http: true` in `sources.yml` |
 | Vimeo, Bandcamp, OCRemix, Soundgasm, Pornhub | links | switched off by default |
 

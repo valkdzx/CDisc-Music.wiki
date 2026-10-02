@@ -5,7 +5,7 @@ Tab completion offers only what you have permission for. Commands under `admin` 
 | Command | Does | Permission |
 | --- | --- | --- |
 | `/cdisc create <link or search>` | Writes a track onto the disc or goat horn in your hand | `cdisc.disc.create` |
-| `/cdisc create broadcast:<name>` | Makes a [[broadcast disc|Broadcasts]] | `cdisc.disc.broadcast` |
+| `/cdisc create broadcast:<name>` | Makes a [broadcast disc](Broadcasts) | `cdisc.disc.broadcast` |
 | `/cdisc disc playlist <link or search>` | Writes a playlist onto blank discs | `cdisc.disc.playlist` |
 | `/cdisc disc clear` | Returns the held disc or horn to normal | `cdisc.disc.clear` |
 | `/cdisc disc convert` | Converts a pv-addon-discs disc | `cdisc.disc.convert` |

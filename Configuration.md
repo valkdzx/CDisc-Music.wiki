@@ -33,15 +33,15 @@ So there is nothing to do by hand after an update.
 | --- | --- |
 | `language` | `auto` or a fixed language. See [[Languages]] |
 | `voice-backend`, `svc-config`, `pv-config` | Voice plugin choice, base hearing range, category names. See [[Installation]] |
-| `beacon-range-boost` | See [[Portable jukebox and range|Portable-Jukebox-and-Range]] |
+| `beacon-range-boost` | See [Portable jukebox and range](Portable-Jukebox-and-Range) |
 | `volume` | Default jukebox volume, in percent |
-| `crossfade` | Seconds of blend between queued discs. See [[Player screen|Player-Screen]] |
+| `crossfade` | Seconds of blend between queued discs. See [Player screen](Player-Screen) |
 | `broadcast` | See [[Broadcasts]] |
-| `sound-anchor`, `portable-jukebox` | See [[Portable jukebox and range|Portable-Jukebox-and-Range]] |
-| `worldguard` | See [[Integrations and API|Integrations-and-API]] |
-| `goat-horn` | See [[Creating discs|Creating-Discs]] |
-| `speaker-group` | See [[Speaker groups|Speaker-Groups]] |
-| `lyrics` | Server defaults for the hologram. See [[Lyrics and holograms|Lyrics-and-Holograms]] |
+| `sound-anchor`, `portable-jukebox` | See [Portable jukebox and range](Portable-Jukebox-and-Range) |
+| `worldguard` | See [Integrations and API](Integrations-and-API) |
+| `goat-horn` | See [Creating discs](Creating-Discs) |
+| `speaker-group` | See [Speaker groups](Speaker-Groups) |
+| `lyrics` | Server defaults for the hologram. See [Lyrics and holograms](Lyrics-and-Holograms) |
 | `resume-playback` | Restart playing jukeboxes after a restart |
 | `sneak-mode` | Default crouch behaviour: `toggle`, `release`, `off` |
 | `player-dialog`, `player-dialog-refresh-ticks` | Player screen as a dialog on 1.21.6+ |
@@ -58,7 +58,7 @@ So there is nothing to do by hand after an update.
 | `proxy` | An outgoing HTTP proxy for every request |
 | `enabled` | Each source on or off |
 | `search` | Result counts |
-| `local` | The music folder and downloads. See [[Local music folder|Local-Music-Folder]] |
+| `local` | The music folder and downloads. See [Local music folder](Local-Music-Folder) |
 | `soundcloud`, `yandex-music`, `vk-music` | Backend addresses for those services |
 | `youtube` | See [[YouTube]] |
 

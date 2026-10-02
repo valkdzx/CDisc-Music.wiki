@@ -59,7 +59,7 @@ A file can carry its own settings in a `.jsonc` file beside it, `rain.mp3.jsonc`
 | --- | --- |
 | `name` | The name shown in `local:` completion |
 | `default-volume` | 0 to 100; without it, `volume` in `config.yml` applies |
-| `permissions` | One permission, or several in a list, read the same way as [[permissions.yml|Permissions]]: any one is enough, and `!` in front lets in everyone who hasn't got it. `cdisc.admin` always may |
+| `permissions` | One permission, or several in a list, read the same way as [permissions.yml](Permissions): any one is enough, and `!` in front lets in everyone who hasn't got it. `cdisc.admin` always may |
 | `metadata.title`, `author` | Shown instead of the file's own tags |
 | `metadata.text`, `one-line` | One line shown instead of title and author, when `one-line` is true |
 | `lyrics.lines` | Either an object of `"mm:ss": "line"`, or a list of `"[01:23] line"` strings |
